@@ -1,0 +1,11 @@
+Metric,Value
+total_records,1233.0
+total_columns,35.0
+missing_values,0.0
+duplicate_records,0.0
+numeric_columns,13.0
+text_columns,16.0
+date_columns,2.0
+negative_sales,0.0
+zero_sales,0.0
+completeness_rate,100.0
